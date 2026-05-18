@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Welcome to Nursery Plants - Fresh Market</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    .hero-section {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1483794344563-d27a8d18014e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+    
+    /* Updated to match your other pages */
+    .navbar {
+      background-color: #007BFF !important; /* Navbar color */
+    }
+    
+    .btn-cyan {
+      background-color: #00BFFF; /* Button color */
+      color: white;
+    }
+    
+    .btn-cyan:hover {
+      background-color: #009ACD; /* Darker shade on hover */
+    }
+    
+    .feature-icon {
+      font-size: 2.5rem;
+      color: #007BFF; /* Using navbar color for icons */
+      margin-bottom: 1rem;
+    }
+    
+    .testimonial-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    
+    footer {
+      background-color: #f8f9fa;
+    }
+    
+    .cta-section {
+      background-color: #007BFF;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation - Updated to match your color scheme -->
+  <nav class="navbar navbar-expand-lg navbar-dark py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Nursery Plants</a>
+      <div class="d-flex ms-auto align-items-center">
+        <a href="plants.html" class="btn btn-cyan me-2">Browse Plants</a>
+        <a href="contact.html" class="btn btn-cyan me-2">Contact</a>
+       
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container text-center">
+      <h1 class="display-3 fw-bold mb-4">Bring Nature Home</h1>
+      <p class="lead mb-5">Discover our premium collection of plants that purify your air and beautify your space</p>
+      <a href="plants.html" class="btn btn-cyan btn-lg px-4 py-2">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">Why Choose Us?</h2>
+      <div class="row g-4">
+        <div class="col-md-4 text-center">
+          <div class="feature-icon">
+            <i class="fas fa-seedling"></i>
+          </div>
+          <h3>Premium Quality</h3>
+          <p>We source only the healthiest plants from trusted growers to ensure your satisfaction.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="feature-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <h3>Fast Delivery</h3>
+          <p>Get your plants delivered quickly with our careful packaging to maintain plant health.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="feature-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>Expert Support</h3>
+          <p>Our plant experts are available to help you choose and care for your plants.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Plants Preview -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">Popular Plants</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/rose.jpg" class="card-img-top" alt="Rose Plant">
+            <div class="card-body">
+              <h5 class="card-title">Rose Plant</h5>
+              <p class="card-text">A fragrant flowering plant perfect for your garden.</p>
+              <a href="plants.html" class="btn btn-cyan">View All Plants</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/money.jpg" class="card-img-top" alt="Money Plant">
+            <div class="card-body">
+              <h5 class="card-title">Money Plant</h5>
+              <p class="card-text">Low-maintenance indoor plant that brings good luck.</p>
+              <a href="plants.html" class="btn btn-cyan">View All Plants</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/bonsai.jpg" class="card-img-top" alt="Bonsai Tree">
+            <div class="card-body">
+              <h5 class="card-title">Bonsai Tree</h5>
+              <p class="card-text">Miniature tree with artistic beauty.</p>
+              <a href="plants.html" class="btn btn-cyan">View All Plants</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold">What Our Customers Say</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <div class="d-flex align-items-center mb-3">
+              <img src="https://randomuser.me/api/portraits/women/32.jpg" class="testimonial-img me-3">
+              <div>
+                <h5 class="mb-0">Priya Sharma</h5>
+                <small class="text-muted">Mumbai</small>
+              </div>
+            </div>
+            <p>"The rose plants I ordered arrived in perfect condition and bloomed beautifully!"</p>
+            <div class="text-warning">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <div class="d-flex align-items-center mb-3">
+              <img src="https://randomuser.me/api/portraits/men/45.jpg" class="testimonial-img me-3">
+              <div>
+                <h5 class="mb-0">Rahul Patel</h5>
+                <small class="text-muted">Delhi</small>
+              </div>
+            </div>
+            <p>"Excellent customer service and my money plant is thriving after 6 months."</p>
+            <div class="text-warning">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <div class="d-flex align-items-center mb-3">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" class="testimonial-img me-3">
+              <div>
+                <h5 class="mb-0">Ananya Reddy</h5>
+                <small class="text-muted">Bangalore</small>
+              </div>
+            </div>
+            <p>"The bonsai tree was a perfect gift for my father. He absolutely loves it!"</p>
+            <div class="text-warning">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="py-5 cta-section">
+    <div class="container text-center">
+      <h2 class="mb-4">Ready to Transform Your Space?</h2>
+      <p class="lead mb-4">Join thousands of happy customers who've brought nature into their homes.</p>
+      <a href="plants.html" class="btn btn-light btn-lg px-4 py-2">Shop Plants Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5>Nursery Plants</h5>
+          <p>Bringing nature closer to you with our premium selection of plants for every home and garden.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="plants.html" class="text-decoration-none">Shop Plants</a></li>
+            <li><a href="contact.html" class="text-decoration-none">Contact Us</a></li>
+            <li><a href="cart.html" class="text-decoration-none">Your Cart</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Connect With Us</h5>
+          <div class="social-icons">
+            <a href="#" class="text-decoration-none me-2"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-decoration-none me-2"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-decoration-none me-2"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-decoration-none"><i class="fab fa-pinterest"></i></a>
+          </div>
+          <p class="mt-2">hnshinde2006@gmail.com<br>+91-9890589063</p>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center mb-0">&copy; 2025 Fresh Market. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
